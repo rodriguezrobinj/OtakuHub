@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MangaReader.Desktop", "MangaReader.Desktop\MangaReader.Desktop.csproj", "{1C304C62-545E-490C-B855-51A234378974}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MangaReader.Core", "MangaReader.Core\MangaReader.Core.csproj", "{DB33B0CA-4056-4164-B139-976A7AADE7B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MangaReader.Infrastructure", "MangaReader.Infrastructure\MangaReader.Infrastructure.csproj", "{BAFF737A-EC1D-436F-9BFA-4F626D7A12C8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C304C62-545E-490C-B855-51A234378974}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{1C304C62-545E-490C-B855-51A234378974}.Debug|Any CPU.Build.0 = Debug|x86
+		{1C304C62-545E-490C-B855-51A234378974}.Release|Any CPU.ActiveCfg = Release|x86
+		{1C304C62-545E-490C-B855-51A234378974}.Release|Any CPU.Build.0 = Release|x86
+		{DB33B0CA-4056-4164-B139-976A7AADE7B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB33B0CA-4056-4164-B139-976A7AADE7B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB33B0CA-4056-4164-B139-976A7AADE7B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB33B0CA-4056-4164-B139-976A7AADE7B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAFF737A-EC1D-436F-9BFA-4F626D7A12C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAFF737A-EC1D-436F-9BFA-4F626D7A12C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAFF737A-EC1D-436F-9BFA-4F626D7A12C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAFF737A-EC1D-436F-9BFA-4F626D7A12C8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

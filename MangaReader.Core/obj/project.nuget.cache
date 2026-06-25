@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6WpBb4+NPsM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HP\\OneDrive\\Documentos\\PROYECTO MIHON\\MangaReader.Core\\MangaReader.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HP\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512"
+  ],
+  "logs": []
+}

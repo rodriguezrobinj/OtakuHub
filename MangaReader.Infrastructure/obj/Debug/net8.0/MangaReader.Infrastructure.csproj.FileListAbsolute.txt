@@ -1,0 +1,15 @@
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\bin\Debug\net8.0\MangaReader.Infrastructure.deps.json
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\bin\Debug\net8.0\MangaReader.Infrastructure.dll
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\bin\Debug\net8.0\MangaReader.Infrastructure.pdb
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\bin\Debug\net8.0\MangaReader.Core.dll
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\bin\Debug\net8.0\MangaReader.Core.pdb
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaReader.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaReader.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaReader.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaReader.Infrastructure.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaReader.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaRea.75DD048E.Up2Date
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaReader.Infrastructure.dll
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\refint\MangaReader.Infrastructure.dll
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\MangaReader.Infrastructure.pdb
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Infrastructure\obj\Debug\net8.0\ref\MangaReader.Infrastructure.dll

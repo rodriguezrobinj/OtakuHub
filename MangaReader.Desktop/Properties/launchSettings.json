@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MangaReader.Desktop (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "MangaReader.Desktop (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
