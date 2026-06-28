@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MangaReader.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85c0f71484a710204e8bdea4d740d288bc0a7a50")]
 [assembly: System.Reflection.AssemblyProductAttribute("MangaReader.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MangaReader.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

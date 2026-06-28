@@ -1,12 +1,13 @@
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\bin\Debug\net8.0\MangaReader.Core.deps.json
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\bin\Debug\net8.0\MangaReader.Core.dll
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\bin\Debug\net8.0\MangaReader.Core.pdb
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.csproj.AssemblyReference.cache
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.AssemblyInfoInputs.cache
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.AssemblyInfo.cs
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.sourcelink.json
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.dll
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\refint\MangaReader.Core.dll
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.pdb
 C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\ref\MangaReader.Core.dll
-C:\Users\HP\OneDrive\Documentos\PROYECTO MIHON\MangaReader.Core\obj\Debug\net8.0\MangaReader.Core.csproj.AssemblyReference.cache

@@ -80,4 +80,32 @@ public partial class ExploreViewModel : ObservableObject
         if (manga == null) return;
         await _databaseService.SaveMangaToLibraryAsync(manga);
     }
+    
+    // Este método se ejecutará cuando el usuario presione "Enter" en la barra de búsqueda
+    public async Task SearchMangasAsync(string query)
+    {
+        if (SelectedExtension == null || IsLoading) return;
+
+        IsLoading = true;
+        ExploreMangas.Clear();
+
+        try
+        {
+            // Ejecutamos la búsqueda (por defecto traemos la página 1)
+            var mangas = await SelectedExtension.SearchMangaAsync(query, 1);
+            
+            foreach (var manga in mangas)
+            {
+                ExploreMangas.Add(manga);
+            }
+        }
+        catch (Exception ex)
+        {
+            System.Diagnostics.Debug.WriteLine($"Error en la búsqueda: {ex.Message}");
+        }
+        finally
+        {
+            IsLoading = false;
+        }
+    }
 }
