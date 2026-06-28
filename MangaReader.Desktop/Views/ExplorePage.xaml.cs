@@ -32,4 +32,21 @@ public partial class ExplorePage : Page
             button.IsEnabled = false;
         }
     }
+    
+    // Añade este método debajo de tu AddManga_Click
+    private async void SearchBox_QuerySubmitted(Microsoft.UI.Xaml.Controls.AutoSuggestBox sender, Microsoft.UI.Xaml.Controls.AutoSuggestBoxQuerySubmittedEventArgs args)
+    {
+        string query = args.QueryText;
+
+        if (!string.IsNullOrWhiteSpace(query))
+        {
+            // Ejecutamos la búsqueda
+            await ViewModel.SearchMangasAsync(query);
+        }
+        else
+        {
+            // Si el usuario borra la barra y da Enter, recargamos el catálogo popular
+            ViewModel.LoadMangasCommand.Execute(null);
+        }
+    }
 }

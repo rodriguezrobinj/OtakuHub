@@ -224,10 +224,66 @@ public class LeerCapituloExtension : BaseMangaExtension
 
     // Métodos para futuras implementaciones (Barra de búsqueda en la app)
     public override Task<Manga> GetMangaDetailsAsync(string mangaUrl) => throw new NotImplementedException();
-    public override Task<List<Manga>> SearchMangaAsync(string query, int page) => throw new NotImplementedException();
 
     private double ParseChapterNumber(string text)
     {
         return double.TryParse(System.Text.RegularExpressions.Regex.Match(text, @"\d+(\.\d+)?").Value, out double result) ? result : 0;
+    }
+    
+    public override async Task<List<Manga>> SearchMangaAsync(string query, int page)
+    {
+        var mangas = new List<Manga>();
+        
+        // 1. Formateamos el texto: La API usa '+' en lugar de espacios (ej. "One+piece")
+        string formattedQuery = Uri.EscapeDataString(query).Replace("%20", "+");
+        
+        // 2. El endpoint secreto que descubriste
+        string apiUrl = $"{BaseUrl}/search-autocomplete?term={formattedQuery}"; 
+        
+        try
+        {
+            // 3. Simulamos una petición silenciosa de navegador
+            using var client = new System.Net.Http.HttpClient();
+            client.DefaultRequestHeaders.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64)");
+            client.DefaultRequestHeaders.Add("Referer", BaseUrl + "/");
+            client.DefaultRequestHeaders.Add("X-Requested-With", "XMLHttpRequest"); // Cabecera clave para AJAX
+
+            string jsonResponse = await client.GetStringAsync(apiUrl);
+
+            // 4. Convertimos el texto en un Objeto JSON dinámico
+            var jsonArray = System.Text.Json.Nodes.JsonNode.Parse(jsonResponse)?.AsArray();
+
+            if (jsonArray != null)
+            {
+                foreach (var item in jsonArray)
+                {
+                    // 💡 MAGIA JSON: Buscamos las llaves más comunes que usan los CMS de manga.
+                    string title = item["label"]?.ToString() ?? item["title"]?.ToString() ?? item["value"]?.ToString() ?? "Sin Título";
+                    string link = item["link"]?.ToString() ?? item["url"]?.ToString() ?? "";
+                    string cover = item["thumbnail"]?.ToString() ?? item["image"]?.ToString() ?? "";
+
+                    if (!string.IsNullOrEmpty(link))
+                    {
+                        // Aseguramos que los links sean absolutos
+                        if (!link.StartsWith("http")) link = BaseUrl + link;
+                        if (!string.IsNullOrEmpty(cover) && !cover.StartsWith("http")) cover = BaseUrl + cover;
+
+                        mangas.Add(new Manga
+                        {
+                            Title = title.Trim(),
+                            Url = link,
+                            CoverUrl = cover,
+                            SourceName = this.Name
+                        });
+                    }
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            System.Diagnostics.Debug.WriteLine($"[API Error] Búsqueda fallida: {ex.Message}");
+        }
+
+        return mangas;
     }
 }

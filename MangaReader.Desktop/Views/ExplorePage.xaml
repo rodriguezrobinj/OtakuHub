@@ -12,18 +12,24 @@
         </Grid.RowDefinitions>
 
         <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="16" Margin="0,0,0,24">
-            <TextBlock Text="Explorar Fuentes" Style="{StaticResource TitleTextBlockStyle}" FontWeight="Bold" VerticalAlignment="Center"/>
+            <TextBlock Text="Explorar" Style="{StaticResource TitleTextBlockStyle}" FontWeight="Bold" VerticalAlignment="Center"/>
             
             <ComboBox ItemsSource="{x:Bind ViewModel.AvailableExtensions, Mode=OneWay}"
                       SelectedItem="{x:Bind ViewModel.SelectedExtension, Mode=TwoWay}"
                       DisplayMemberPath="Name"
-                      Width="250"
+                      Width="180"
                       VerticalAlignment="Center"/>
             
-            <Button Content="Buscar Mangas" 
+            <Button Content="Populares" 
                     Command="{x:Bind ViewModel.LoadMangasCommand}" 
                     Style="{StaticResource AccentButtonStyle}"
                     VerticalAlignment="Center"/>
+
+            <AutoSuggestBox PlaceholderText="Buscar manga..." 
+                            QueryIcon="Find" 
+                            Width="300" 
+                            VerticalAlignment="Center"
+                            QuerySubmitted="SearchBox_QuerySubmitted" />
         </StackPanel>
 
         <ProgressRing Grid.Row="1" IsActive="{x:Bind ViewModel.IsLoading, Mode=OneWay}" Width="50" Height="50" Canvas.ZIndex="1"/>
